@@ -401,14 +401,14 @@ class SecondPage extends StatelessWidget {
                   child: Row(
                     children: [
                       Image.network(
-                        "https://www.graffitistreet.com/wp-content/uploads/2021/12/Hunto-Excited-Side-Canvas-2021-scaled.jpg",
+                        "https://gdb.voanews.com/EEA0B145-95D4-4532-9C69-D0FCD1833D53_w408_r0_s.jpg",
                         width: 190,
                         height: 190,
                         fit: BoxFit.cover,
                       ),
                       SizedBox(width: 10),
                       Image.network(
-                        "https://www.graffitistreet.com/wp-content/uploads/2021/12/Hunto-Excited-Side-Canvas-2021-scaled.jpg",
+                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzKPkMVN3s9SD_rc2QDfIdQjn3W0tnIkXtQw&s",
                         width: 190,
                         height: 190,
                         fit: BoxFit.cover,
